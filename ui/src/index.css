@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@utility input {
+  @apply border border-gray-300 rounded p-2 text-base w-full box-border;
+}
+
+@utility btn {
+  @apply bg-blue-600 text-white border-none rounded px-4 py-2 text-base cursor-pointer transition-colors duration-300;
+
+  &:hover {
+    @apply bg-blue-500;
+  }
+}
+
+@utility card {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6 backdrop-blur supports-[backdrop-filter]:bg-white/90;
+}
